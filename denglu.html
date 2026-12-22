@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>登录</title>
+        <style>
+            /* 六个导航链接排成一行，左右留点空隙，免得挤在一起 */
+            main p a {
+                margin: 0 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <img src="assets/images/dingbu.jpg" width="1200" alt="dingbu">
+        </header>
+        <main align="center">
+            <!-- 导航链接放在同一行，都是行内元素，不要用 <p> 包 -->
+            <p>
+                <a href="index.html">首页</a>
+                <a href="huobajie.html">火把节</a>
+                <a href="saima.html">赛马</a>
+                <a href="douniu.html">斗牛</a>
+                <a href="douyang.html">斗羊</a>
+                <a href="xuanmei.html">选美</a>
+            </p>
+            <form action="#" method="post">
+                <p>昵称：<input type="text" name="nickname" placeholder="请输入以字符字母不超过8位的昵称"/></p>
+                <p>密码：<input type="password" name="password"/></p>
+                <input type="submit" value="登录">
+                <input type="submit" value="注册">              
+            </form>
+        </main>
+    </body>
+</html>

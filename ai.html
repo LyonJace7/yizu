@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI 小助手 · 火把节文化</title>
+    <link rel="stylesheet" href="assets/css/page.css">
+    <link rel="stylesheet" href="assets/css/ai.css">
+</head>
+<body class="ai-page">
+    <header>
+        <img src="assets/images/dingbu.jpg" alt="布拖火把节">
+        <!-- 登录 / 注册 -->
+        <p><a href="denglu.html">登录</a><a href="nicheng.html">注册</a></p>
+    </header>
+
+    <!-- 导航栏 -->
+    <nav>
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="huobajie.html">火把节</a></li>
+            <li><a href="saima.html">赛马</a></li>
+            <li><a href="douniu.html">斗牛</a></li>
+            <li><a href="douyang.html">斗羊</a></li>
+            <li><a href="xuanmei.html">选美</a></li>
+            <li><a class="on" href="ai.html">AI</a></li>
+        </ul>
+        <form action="#" method="get">
+            <input type="text" name="search" placeholder="请输入搜索内容">
+            <button type="submit">搜索</button>
+        </form>
+    </nav>
+
+    <!-- 两栏：左栏推荐 + 表格，右栏珊瑚红分类 + AI 小人（参照古诗词站版式） -->
+    <main class="ai-main">
+        <div id="zuolan">
+            <div id="content">
+                <h1 class="ai-title">每日推荐：火把节两问</h1>
+
+                <article class="poem">
+                    <h3>《火把节从哪来？》</h3>
+                    <p class="by">传说 · 英雄阿提拉巴</p>
+                    <p>英雄阿提拉巴胜凶神斯热阿比，</p>
+                    <p>天神震怒放出天虫毁坏庄稼；</p>
+                    <p>人们举火把烧了三天三夜，</p>
+                    <p>此后年年六月二十四举火相庆。<sup>[1]</sup></p>
+                </article>
+
+                <article class="poem">
+                    <h3>《三天三夜怎么过？》</h3>
+                    <p class="by">民俗 · 祭火 · 传火 · 送火</p>
+                    <p>头一天祭火，举火绕田祈丰年；</p>
+                    <p>第二天传火，斗牛赛马又选美；</p>
+                    <p>第三天送火，火把连成一条龙，</p>
+                    <p>手拉手打歌到天明。<sup>[2]</sup></p>
+                </article>
+
+                <div class="notes">
+                    <p class="note">[1] 彝族火把节于 2006 年列入第一批国家级非物质文化遗产名录。</p>
+                    <p class="note">[2] 布拖是阿都方言区核心，七月均温 20℃ 上下，故称“火把原乡·清凉布拖”。</p>
+                </div>
+
+                <!-- 对话式 AI 小助手：点右边的 AI 小人也会跳到这里 -->
+                <section class="ai-chat" id="chat">
+                    <div class="chat-head">
+                        <span class="chat-avatar"><img src="assets/images/nvtoxiang-cut.png" alt="头戴银饰的彝族姑娘"></span>
+                        <div>
+                            <strong>AI 小助手 · 火把节问答</strong>
+                            <p>站里的火把节资料我都读过，问我吧～</p>
+                        </div>
+                    </div>
+                    <div class="chat-log" id="chatLog" aria-live="polite">
+                        <div class="msg bot">你好呀！我是火把节 AI 小助手。火把节是哪天、由来传说、三天怎么过、银饰、美食，或者赛马、斗牛、斗羊、选美，都可以问我。</div>
+                    </div>
+                    <div class="chat-chips" id="chatChips">
+                        <button type="button" data-q="火把节是哪天？">火把节是哪天？</button>
+                        <button type="button" data-q="火把节的由来">由来传说</button>
+                        <button type="button" data-q="三天怎么过？">三天怎么过</button>
+                        <button type="button" data-q="阿都银饰有什么讲究？">阿都银饰</button>
+                        <button type="button" data-q="火把节有什么好吃的？">火塘美食</button>
+                    </div>
+                    <form class="chat-form" id="chatForm" autocomplete="off">
+                        <input type="text" id="chatInput" placeholder="输入你的问题，比如：赛马怎么比？" maxlength="40">
+                        <button type="submit">发送</button>
+                    </form>
+                </section>
+
+                <h1 class="ai-title">火把节必知 8 条</h1>
+                <table class="kb-table" rules="group" frame="hsides" cellspacing="0" cellpadding="6">
+                    <thead>
+                    <tr><td>民俗名</td><td>类别</td><td>流行地</td><td>推荐指数</td></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>火把节</td><td>传统节日</td><td>彝族</td><td><span class="stars">★★★</span></td></tr>
+                    <tr><td>朵洛荷</td><td>歌舞</td><td>布拖</td><td><span class="stars">★★★</span></td></tr>
+                    <tr><td>阿都银饰</td><td>服饰</td><td>布拖</td><td><span class="stars">★★★</span></td></tr>
+                    <tr><td>篝火晚会</td><td>民俗</td><td>凉山</td><td><span class="stars">★★★</span></td></tr>
+                    <tr><td>赛马</td><td>竞技</td><td>布拖</td><td><span class="stars">★★★</span></td></tr>
+                    <tr><td>斗牛</td><td>竞技</td><td>布拖</td><td><span class="stars">★★</span></td></tr>
+                    <tr><td>斗羊</td><td>竞技</td><td>布拖</td><td><span class="stars">★★</span></td></tr>
+                    <tr><td>选美</td><td>民俗</td><td>布拖</td><td><span class="stars">★★</span></td></tr>
+                    </tbody>
+                </table>
+                <p class="ai-total">总计 8 条，共 1200 字</p>
+
+                <h1 class="ai-title"></h1>
+                <ul class="ai-wiki">
+                    
+                </ul>
+            </div>
+        </div>
+
+        <aside id="fenlei">
+            <h2 class="side-title">火把节分类</h2>
+
+            <figure class="side-pic">
+                <img src="assets/images/yang.jpg" alt="布拖火把节斗羊比赛">
+                <figcaption>斗羊</figcaption>
+            </figure>
+
+            <ul class="fenlei-list">
+                <li><a href="huobajie.html">火把节</a></li>
+                <li><a href="huobajie.html">祭火</a></li>
+                <li><a href="huobajie.html">传火</a></li>
+                <li><a href="huobajie.html">送火</a></li>
+                <li><a href="index.html">朵洛荷</a></li>
+                <li><a href="index.html">达体舞</a></li>
+                <li><a href="index.html">篝火晚会</a></li>
+                <li><a href="douniu.html">斗牛</a></li>
+                <li><a href="saima.html">赛马</a></li>
+                <li><a href="douyang.html">斗羊</a></li>
+                <li><a href="xuanmei.html">选美</a></li>
+                <li><a href="xuanmei.html">阿都银饰</a></li>
+                <li><a href="xuanmei.html">黄伞</a></li>
+                <li><a href="huobajie.html">毕摩</a></li>
+                <li><a href="index.html">火塘</a></li>
+                <li><a href="index.html">砣砣肉</a></li>
+                <li><a href="index.html">苦荞粑粑</a></li>
+                <li><a href="index.html">杆杆酒</a></li>
+                <li><a href="index.html">彝族年</a></li>
+                <li><a href="index.html">阿都方言</a></li>
+            </ul>
+
+            <!-- 右下角 AI 小人：点击跳到上面的问答框 -->
+            <a class="ai-ask" id="askLink" href="#chat" title="去问 AI 小助手">
+                <span class="bubble">想聊火把节？问我呀</span>
+                <span class="mascot"><img src="assets/images/nvtoxiang-cut.png" alt="头戴银饰的彝族姑娘"></span>
+            </a>
+        </aside>
+    </main>
+
+    <footer>
+        <hr width="90%">
+        <img src="assets/images/xiabu.png" width="100" alt="badge">
+        <p>联系方式：180xxxxx<br>地址：遂宁工程职业学院</p>
+    </footer>
+
+    <script>
+        (function () {
+            // 火把节知识库：按关键词命中回答，越具体的规则放越前面
+            var KB = [
+                { k: ['你好', '您好', 'hi', 'hello', '在吗'], a: '你好呀！我是火把节 AI 小助手。你可以问我：火把节是哪天、由来传说、三天怎么过、银饰、美食，或者赛马、斗牛、斗羊、选美。' },
+                { k: ['时间', '哪天', '什么时候', '日期', '几月', '几号', '多久'], a: '彝族火把节每年农历六月二十四前后举行，持续三天；布拖的公历时间多在 7 月下旬，2006 年被列入第一批国家级非物质文化遗产名录。' },
+                { k: ['由来', '传说', '起源', '怎么来的', '为什么', '阿提拉巴', '斯热阿比'], a: '流传最广的传说是：英雄阿提拉巴战胜凶神斯热阿比，天神震怒放出“天虫”毁坏庄稼，人们举火把烧了三天三夜保住了收成，此后年年六月二十四举火相庆，遂成火把节。' },
+                { k: ['三天', '流程', '祭火', '传火', '送火', '怎么过', '干什么'], a: '第一天祭火：毕摩诵经、举火绕田祈丰年；第二天传火（玩火）：斗牛、赛马、斗羊、选美、朵洛荷；第三天送火：火把汇成篝火，手拉手打歌到天亮。' },
+                { k: ['美食', '好吃', '吃', '砣砣肉', '苦荞', '杆杆酒', '火塘'], a: '火塘边少不了砣砣肉（大块猪肉蘸盐和辣椒面）、苦荞粑粑（高山苦荞做的荞饼，微苦回甘）和杆杆酒（荞麦酿的咂酒，一根竹管轮着喝）。家中火塘终年不灭，是火把节“祭火”的源头。' },
+                { k: ['银饰', '服饰', '衣服', '查尔瓦', '穿', '打扮'], a: '布拖阿都彝族服饰以厚重的查尔瓦、彩绣衣领和满身银饰闻名：姑娘们头戴银泡、胸挂银铃，走一步响一片，节庆时撑起黄伞。日月、火焰、羊角、蕨草纹样记录着迁徙与农耕记忆，所以被称作“穿在身上的历史”。' },
+                { k: ['朵洛荷', '歌舞', '黄伞', '达体', '跳舞', '唱歌'], a: '朵洛荷是火把节的开场歌舞：姑娘们撑着黄伞、手拉手围圈而唱，歌声清亮悠长；入夜后大家围着篝火跳达体舞、唱山歌，火把连成火龙。' },
+                { k: ['选美', '金索玛', '美女', '姑娘'], a: '布拖选美不是单纯比外貌，而是服饰、歌舞、礼仪的综合评选，冠军称“金索玛”。参赛者是身着盛装、佩戴厚重银饰的彝族未婚女性，分青年组和少年组，源于“朵洛荷”歌舞文化。' },
+                { k: ['赛马', '骑马'], a: '赛马多在开阔草坝或河谷平地举行，骑手多为青少年。按年龄和马体高分组的直线或环形竞速，分预赛、决赛，以到达终点的先后判定名次，骑手需佩戴护具。' },
+                { k: ['斗牛'], a: '斗牛是布拖彝族聚居区很有代表性的传统民俗活动，限成年健康公牛（黄牛、西门塔尔、杂交牛）。主流赛制是单败淘汰赛（初赛、决赛），一方主动逃离赛场、不敢对峙或被顶退即告负。' },
+                { k: ['斗羊'], a: '斗羊多选用本地成年公羊，以犄角对冲角力决胜负。参赛羊只需体健无伤病、角形完整，通常按体重分级，采用单败淘汰或循环积分，一方退避不战、转身逃跑或被顶出场外即负。' },
+                { k: ['布拖', '哪里', '地点', '在哪', '位置'], a: '布拖在四川省凉山彝族自治州东南部，是阿都方言区核心地带，以“火把原乡”“朵洛荷之乡”“银饰之乡”闻名，七月均温 20℃ 上下，故有“火把原乡·清凉布拖”之称。' },
+                { k: ['非遗', '2006', '遗产'], a: '2006 年，彝族火把节被列入第一批国家级非物质文化遗产名录。' },
+                { k: ['ai', '人工智能', '能做什么', '作用'], a: 'AI 能帮火把节做不少事：整理毕摩诵经和老人讲的口述传说、辅助彝语与汉语互译、用 AI 绘画还原节庆场景做海报文创，还能当对话式数字导览讲解习俗。' }
+            ];
+
+            var FALLBACK = '这个问题我还没学会～你可以问我：火把节是哪天、由来传说、三天怎么过、朵洛荷、阿都银饰、火塘美食，或者赛马、斗牛、斗羊、选美。';
+
+            var log = document.getElementById('chatLog');
+            var form = document.getElementById('chatForm');
+            var input = document.getElementById('chatInput');
+            var chips = document.getElementById('chatChips');
+            var chat = document.getElementById('chat');
+            var askLink = document.getElementById('askLink');
+
+            // 按关键词匹配答案
+            function answerOf(q) {
+                var s = q.toLowerCase();
+                for (var i = 0; i < KB.length; i++) {
+                    var keys = KB[i].k;
+                    for (var j = 0; j < keys.length; j++) {
+                        if (s.indexOf(keys[j]) !== -1) {
+                            return KB[i].a;
+                        }
+                    }
+                }
+                return FALLBACK;
+            }
+
+            // 往对话区追加一条消息
+            function addMsg(text, who) {
+                var div = document.createElement('div');
+                div.className = 'msg ' + who;
+                div.textContent = text;
+                log.appendChild(div);
+                log.scrollTop = log.scrollHeight;
+                return div;
+            }
+
+            // 提问：先显示用户的话，半秒后 AI 给出回答
+            function ask(text) {
+                text = text.replace(/^\s+|\s+$/g, '');
+                if (!text) {
+                    input.focus();
+                    return;
+                }
+                addMsg(text, 'me');
+                var tip = addMsg('正在翻资料……', 'bot typing');
+                setTimeout(function () {
+                    tip.classList.remove('typing');
+                    tip.textContent = answerOf(text);
+                    log.scrollTop = log.scrollHeight;
+                }, 500);
+            }
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                ask(input.value);
+                input.value = '';
+                input.focus();
+            });
+
+            chips.addEventListener('click', function (e) {
+                var btn = e.target.closest ? e.target.closest('button') : null;
+                if (!btn) {
+                    return;
+                }
+                ask(btn.getAttribute('data-q'));
+            });
+
+            // AI 小人：点了就滚到问答框并聚焦输入框
+            askLink.addEventListener('click', function (e) {
+                e.preventDefault();
+                if (chat.scrollIntoView) {
+                    chat.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+                input.focus();
+            });
+        })();
+    </script>
+</body>
+</html>

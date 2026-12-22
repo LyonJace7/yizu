@@ -1,0 +1,272 @@
+   /* 子页面公共样式：火把节 / 赛马 / 斗牛 / 斗羊 / 选美 */
+  
+
+/* ===== 页面重置 ===== */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== 顶部大图 + 右上角登录/注册 ===== */
+header {
+    position: relative;
+    aspect-ratio: 2239 / 477; /* 裁掉原图底部的米色留白 */
+    overflow: hidden;
+}
+
+header img {
+    display: block;
+    width: 100%;
+}
+
+header p {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    margin: 0;
+}
+
+header p a {
+    margin-left: 8px;
+    padding: 4px 12px;
+    background-color: rgba(74, 74, 30, 0.5); /* 半透明，透出底图 */
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+header p a:hover {
+    background-color: rgba(74, 74, 30, 0.8);
+}
+
+/* ===== 导航条（与首页一致） ===== */
+nav {
+    background-color: #75752f;
+    overflow: hidden;
+}
+
+nav ul {
+    float: left;
+    margin: 0 0 0 200px;
+    padding: 0;
+    list-style: none;
+}
+
+nav ul li {
+    float: left;
+    margin: 10px;
+}
+
+nav a {
+    position: relative;
+    display: inline-block;
+    color: #f6f5e3;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.18s ease, transform 0.18s ease;
+}
+
+/* 下划线用伪元素画：从中间展开，不占布局，不会推动其它导航项 */
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -3px;
+    width: 0;
+    height: 2px;
+    border-radius: 1px;
+    background-color: #f6f5e3;
+    transform: translateX(-50%);
+    transition: width 0.2s ease;
+}
+
+nav a:hover {
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav form {
+    float: right;
+    margin: 10px;
+}
+
+nav input {
+    width: 170px;
+    padding: 3px 6px;
+    border: 1px solid #d9d8bf;
+}
+
+nav button {
+    padding: 3px 8px;
+    border: 1px solid #d9d8bf;
+    background-color: #f6f5e3;
+    color: #4a4a1e;
+}
+
+/* ===== 正文 ===== */
+main {
+    padding: 20px 60px 30px;
+    text-align: center;
+}
+
+main h2 {
+    margin: 10px 0 18px;
+    font-size: 26px;
+    color: #d90b0b;
+}
+
+main h3 {
+    margin: 24px 0 8px;
+    font-size: 18px;
+    color: #75752f; /* 橄榄绿，与导航条同色 */
+}
+
+main p {
+    max-width: 820px;
+    margin: 0 auto 12px;
+    font-size: 15px;
+    line-height: 1.9;
+    color: hsl(0, 0%, 4%);
+    text-align: justify;
+}
+
+/* 表格：沿用标签上的 rules / frame 属性，这里只做居中 */
+main table {
+    margin: 10% auto 20%;
+}
+
+/* 视频：统一缩放到 16:9 画幅；画面按比例完整显示，竖屏素材左右留深色边，不拉伸不变形 */
+main video {
+    display: block;
+    width: min(100%, 800px);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 12px auto 0;
+    background-color: #1a1412;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+/* 并排的两张图（选美页） */
+.photos {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 18px;
+}
+
+.photos img {
+    max-width: 100%;
+}
+
+/* ===== 评论 / 互动区（赛马页） ===== */
+
+/* 所有按钮统一成圆角药丸形 */
+main button {
+    padding: 5px 16px;
+    border: 1px solid #c9c8a8;
+    border-radius: 16px;
+    background-color: #f6f5e3;
+    color: #4a4a1e;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+main button:hover {
+    background-color: #75752f;
+    border-color: #75752f;
+    color: #fff;
+}
+
+main button:active {
+    background-color: #5d5d24;
+    border-color: #5d5d24;
+}
+
+main textarea {
+    display: block;
+    width: 80%;
+    max-width: 640px;
+    margin: 12px auto;
+    padding: 8px;
+    border: 1px solid #d9d8bf;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+/* 输入时边框变橄榄绿，提示这里是焦点 */
+main textarea:focus {
+    outline: none;
+    border-color: #75752f;
+}
+
+/* 点赞 / 转发 / 收藏 这一行居中 */
+main form p {
+    text-align: center;
+}
+
+/* 三个按钮之间留点空隙 */
+main form p button {
+    margin: 0 5px;
+}
+
+/* 提交评论按钮单独居中 */
+main form > button {
+    display: block;
+    margin: 0 auto;
+}
+
+/* ===== 页脚 ===== */
+footer {
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+    padding: 0 0 10px;
+}
+
+/* ===== 当前页导航项高亮（AI 页） ===== */
+nav a.on {
+    color: #fff;
+}
+
+nav a.on::after {
+    width: 100%;
+}
+
+/* ===== AI 页：文化要点列表 / 流程表 ===== */
+main ul {
+    max-width: 820px;
+    margin: 8px auto 18px;
+    padding-left: 24px;
+    font-size: 15px;
+    line-height: 1.9;
+    color: hsl(0, 0%, 4%);
+    text-align: left;
+}
+
+main ul li {
+    margin-bottom: 4px;
+}
+
+main ul li b {
+    color: #75752f;
+}
+
+main table.ai-table {
+    margin: 14px auto 22px;
+}
+
+main table.ai-table caption {
+    padding-bottom: 6px;
+    font-weight: bold;
+    color: #75752f;
+}
